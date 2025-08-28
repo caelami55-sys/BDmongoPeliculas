@@ -1,0 +1,49 @@
+[{
+  "_id": {
+    "$oid": "68af945ba06a5f1c09fde85f"
+  },
+  "nombre": "Blancanieves",
+  "fecha de estreno": "21 de marzo"
+},
+{
+  "_id": {
+    "$oid": "68af94a1a06a5f1c09fde861"
+  },
+  "nombre": "Minecraft",
+  "fecha de estreno": "4 de abril"
+},
+{
+  "_id": {
+    "$oid": "68af94dca06a5f1c09fde863"
+  },
+  "nombre": "Lilo y Stich",
+  "fecha de estreno": "23 de mayo"
+},
+{
+  "_id": {
+    "$oid": "68af9529a06a5f1c09fde865"
+  },
+  "nombre": "Como entrenar a tu dragon",
+  "fecha de estreno": "13 de junio"
+},
+{
+  "_id": {
+    "$oid": "68af955ea06a5f1c09fde867"
+  },
+  "nombre": "F1",
+  "fecha de estreno": "27 de junio"
+},
+{
+  "_id": {
+    "$oid": "68af95cfa06a5f1c09fde869"
+  },
+  "nombre": "Elio",
+  "fecha de estreno": "9 de julio"
+},
+{
+  "_id": {
+    "$oid": "68af9648a06a5f1c09fde86b"
+  },
+  "nombre": "Jurassic world El renacer",
+  "fecha de estreno": "2 de julio"
+}]
